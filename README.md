@@ -6,7 +6,7 @@
 
 <picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg"><img src="profile/cards/stack-dark.svg" width="100%" alt="Tech stack"></picture>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-light.svg"><img src="profile/cards/projects-dark.svg" width="100%" alt="All projects — 27 code repositories"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-light.svg"><img src="profile/cards/projects-dark.svg" width="100%" alt="All projects — 26 code repositories"></picture>
 
 <picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/section-games-light.svg"><img src="profile/cards/section-games-dark.svg" width="100%" alt="Games"></picture>
 
@@ -42,7 +42,6 @@
 <a href="https://github.com/KareemM0hamed0/kareem-fawzy-animated-portfolio"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/repo-kareem-fawzy-animated-portfolio-light.svg"><img src="profile/cards/repo-kareem-fawzy-animated-portfolio-dark.svg" width="49%" alt="Animated Portfolio"></picture></a>
 <a href="https://github.com/KareemM0hamed0/Target-Pro"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/repo-Target-Pro-light.svg"><img src="profile/cards/repo-Target-Pro-dark.svg" width="49%" alt="Target-Pro"></picture></a>
 <a href="https://github.com/KareemM0hamed0/my-website"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/repo-my-website-light.svg"><img src="profile/cards/repo-my-website-dark.svg" width="49%" alt="my-website"></picture></a>
-<a href="https://github.com/KareemM0hamed0/Gashak"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/repo-Gashak-light.svg"><img src="profile/cards/repo-Gashak-dark.svg" width="49%" alt="Gashak"></picture></a>
 
 <a href="https://github.com/KareemM0hamed0/kareem-projects-showcase"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-showcase-light.svg"><img src="profile/cards/project-showcase-dark.svg" width="49%" alt="Projects Showcase"></picture></a>
 
