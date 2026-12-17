@@ -55,3 +55,40 @@
 <picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg"><img src="profile/cards/footer-dark.svg" width="100%" alt="git push"></picture>
 
 </div>
+
+
+## Kareem Mohamed Fawzy
+
+**IT Technical Support Specialist** · Systems & Information Management graduate — Alexandria, Egypt.
+
+Motivated IT graduate with hands-on experience in technical support, software tools, cybersecurity fundamentals, and enterprise systems (SAP). Proven ability to troubleshoot issues, support end-users, and maintain data systems with high accuracy.
+
+**Stack:** HTML · CSS · JavaScript · WordPress · SQL · Java & Python fundamentals · Firebase · SAP ERP · MS Office & Excel · Network fundamentals (TCP/IP, LAN/WAN) · Windows support · Cybersecurity awareness
+
+### Experience
+- **IT Support & Data Systems Trainee — PharmaOverseas** (Sep 2022): SAP ERP order processing, inventory data, delivery coordination, accounting data entry, CRM/telesales operations.
+- **Financial Technology & Digital Banking Intern — Commercial International Bank (CIB)** (2022–2023): 3-stage program in financial inclusion, digital marketing, information security and banking facilities, ending in a live branch placement.
+- **Banking Systems & Customer Support Trainee — Banque Misr** (Jul–Aug 2022): core banking systems, account management and customer service protocols.
+- **Entrepreneurship & Innovation Scholar — Innov Egypt Program**: entrepreneurship, project management, intellectual property and startup frameworks.
+
+### Education
+- **Bachelor of Management Systems & Information Technology** — Alexandria Academy for Management & Accounting, 2020–2024. **Graduated 1st in class, 4 consecutive years.**
+
+### Certifications
+10 certifications and programs, including Cybersecurity and Corporate Tax & Global Banking job simulations (HSBC, 2024), Python Programming (Mahara-Tech / Udemy, 2024), Java and Cyber Security (Google Developers Launchpad, 2023), Computer Networks Fundamentals (Mahara-Tech, 2023), and Firebase Web App Development (2021).
+
+### Languages
+Arabic — native · English — intermediate (B1)
+
+### Featured projects
+- [football-president](https://github.com/KareemM0hamed0/football-president) — Arabic RTL football president & management game.
+- [codegame](https://github.com/KareemM0hamed0/codegame) — Egyptian Arabic word-clue party game with private rooms by code.
+- [crm-call-center](https://github.com/KareemM0hamed0/crm-call-center) — Arabic RTL call-center CRM with agent workspace and admin distribution.
+- [wasla-ai](https://github.com/KareemM0hamed0/wasla-ai) — Arabic-first customer-service platform demo with simulated AI replies.
+- [leadhunter-ai](https://github.com/KareemM0hamed0/leadhunter-ai) — Arabic-first B2B lead management with import-only leads and opt-out blocking.
+- [kareem-fawzy-animated-portfolio](https://github.com/KareemM0hamed0/kareem-fawzy-animated-portfolio) — Animated personal portfolio with EN/AR toggle and dark/light mode.
+
+### Contact
+- Portfolio: https://kareem-fawzy-animated-portfolio-programjavahub-6435s-projects.vercel.app
+- LinkedIn: https://linkedin.com/in/KarimMohame
+- GitHub: https://github.com/KareemM0hamed0
