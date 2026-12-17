@@ -6,10 +6,11 @@
 
 <picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg"><img src="profile/cards/stack-dark.svg" width="100%" alt="Tech stack"></picture>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-light.svg"><img src="profile/cards/projects-dark.svg" width="100%" alt="All projects — 26 code repositories"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-light.svg"><img src="profile/cards/projects-dark.svg" width="100%" alt="All projects — 27 code repositories"></picture>
 
 <picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/section-games-light.svg"><img src="profile/cards/section-games-dark.svg" width="100%" alt="Games"></picture>
 
+<a href="https://github.com/KareemM0hamed0/diver-island"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/repo-diver-island-light.svg"><img src="profile/cards/repo-diver-island-dark.svg" width="49%" alt="جزيرة الغواص"></picture></a>
 <a href="https://github.com/KareemM0hamed0/what-would-you-do"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/repo-what-would-you-do-light.svg"><img src="profile/cards/repo-what-would-you-do-dark.svg" width="49%" alt="WHAT WOULD YOU DO?"></picture></a>
 <a href="https://github.com/KareemM0hamed0/qaadet-eshilla"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/repo-qaadet-eshilla-light.svg"><img src="profile/cards/repo-qaadet-eshilla-dark.svg" width="49%" alt="قعدة الشلة"></picture></a>
 <a href="https://github.com/KareemM0hamed0/football-president"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/repo-football-president-light.svg"><img src="profile/cards/repo-football-president-dark.svg" width="49%" alt="FOOTBALL PRESIDENT"></picture></a>
