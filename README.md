@@ -14,6 +14,9 @@
 <a href="https://github.com/KareemM0hamed0/legend-27-apk"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-legend-light.svg"><img src="profile/cards/project-legend-dark.svg" width="49%" alt="LEGEND 27"></picture></a>
 <a href="https://github.com/KareemM0hamed0/millionaire-apk"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-millionaire-light.svg"><img src="profile/cards/project-millionaire-dark.svg" width="49%" alt="المليونير"></picture></a>
 
+<a href="https://watermelon-runner.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-watermelon-light.svg"><img src="profile/cards/project-watermelon-dark.svg" width="49%" alt="بطيخة رنر – Watermelon Runner"></picture></a>
+<a href="https://github.com/KareemM0hamed0/kareem-projects-showcase"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-showcase-light.svg"><img src="profile/cards/project-showcase-dark.svg" width="49%" alt="Projects Showcase"></picture></a>
+
 <picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/repos-light.svg"><img src="profile/cards/repos-dark.svg" width="49%" alt="On GitHub"></picture>
 <picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-dark.svg" width="49%" alt="Languages by repo"></picture>
 
@@ -27,6 +30,7 @@
 
 ### Code repositories
 
+- [watermelon-runner](https://github.com/KareemM0hamed0/watermelon-runner) — Egyptian 3D endless runner, play at watermelon-runner.vercel.app
 - [codegame](https://github.com/KareemM0hamed0/codegame) — Egyptian Arabic word-clue party game, online rooms + Android
 - [crm-call-center](https://github.com/KareemM0hamed0/crm-call-center) — Arabic RTL call-center CRM
 - [rust-chat](https://github.com/KareemM0hamed0/rust-chat) — lightweight native Rust chat app
