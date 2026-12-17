@@ -90,5 +90,5 @@ Arabic — native · English — intermediate (B1)
 
 ### Contact
 - Portfolio: https://kareem-fawzy-animated-portfolio-programjavahub-6435s-projects.vercel.app
-- LinkedIn: https://linkedin.com/in/KarimMohame
+- LinkedIn: https://www.linkedin.com/in/kareem-mohamed-a7b41125a
 - GitHub: https://github.com/KareemM0hamed0
